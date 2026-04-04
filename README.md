@@ -1,4 +1,4 @@
-# TOMATO - Food Ordering Website
+# QuickCrave - Food Ordering Website
 
 This repository hosts the source code for TOMATO, a dynamic food ordering website built with the MERN Stack. It offers a user-friendly platform for seamless online food ordering.
 
@@ -29,8 +29,7 @@ This repository hosts the source code for TOMATO, a dynamic food ordering websit
 
 ## Screenshots
 
-![Hero](https://i.ibb.co/59cwY75/food-hero.png)
-- Hero Section
+
 
 ![Products](https://i.ibb.co/JnNQPyQ/food-products.png)
 - Products Section
